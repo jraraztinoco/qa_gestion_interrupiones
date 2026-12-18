@@ -1,0 +1,3 @@
+[TC-009] estado=PASSED duración=0.0s
+POST /api/auth/login usuario=(sin token) -> HTTP 401 (1.4 ms)
+OK: HTTP 401

@@ -1,0 +1,3 @@
+[TC-113] estado=PASSED duración=0.89s
+OK: dos interrupciones en la lista
+OK: solo AL-02

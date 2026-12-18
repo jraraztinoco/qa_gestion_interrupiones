@@ -1,0 +1,72 @@
+[
+  {
+    "solicitud": "GET /api/indicadores",
+    "usuario": "operador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "GET /api/auditoria",
+    "usuario": "operador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "GET /api/indicadores",
+    "usuario": "despachador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "GET /api/auditoria",
+    "usuario": "despachador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "GET /api/notificaciones",
+    "usuario": "operador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.5
+  }
+]

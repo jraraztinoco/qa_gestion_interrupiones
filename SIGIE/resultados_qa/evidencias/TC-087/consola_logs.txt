@@ -1,0 +1,3 @@
+[TC-087] estado=PASSED duración=0.57s
+OK: ve la lista
+OK: secciones ocultas: {'sec-login': False, 'sec-sesion': True, 'sec-reporte': True, 'sec-lista': True, 'sec-crear': False, 'sec-gestion': False, 'sec-notif': False, 'sec-sup': False}

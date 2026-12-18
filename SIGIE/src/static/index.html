@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>LuzAndina - Interrupciones</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#12263f}
+h1{color:#0b3d91}fieldset{margin:1rem 0;border:1px solid #cbd5e1;border-radius:8px;padding:1rem}
+input,button,textarea{padding:.5rem;margin:.25rem 0;font-size:1rem}button{background:#0b3d91;color:#fff;border:0;border-radius:6px;cursor:pointer}
+pre{background:#f1f5f9;padding:.75rem;border-radius:6px;white-space:pre-wrap}
+</style></head><body>
+<h1>LuzAndina Distribución · Interrupciones eléctricas</h1>
+<fieldset><legend>Consultar mi suministro</legend>
+<input id="c-sum" placeholder="N.º de suministro (8 dígitos)" maxlength="8">
+<button id="c-btn">Consultar</button><pre id="c-out"></pre></fieldset>
+<fieldset><legend>Reportar falta de luz</legend>
+<input id="r-sum" placeholder="N.º de suministro (8 dígitos)" maxlength="8"><br>
+<input id="r-tel" placeholder="Teléfono (9 dígitos)" maxlength="9"><br>
+<textarea id="r-desc" placeholder="Descripción (opcional)" maxlength="200"></textarea><br>
+<button id="r-btn">Enviar reporte</button><pre id="r-out"></pre></fieldset>
+<script>
+async function call(url,opt){const r=await fetch(url,opt);return r.status+" "+JSON.stringify(await r.json(),null,2)}
+document.getElementById('c-btn').onclick=async()=>{document.getElementById('c-out').textContent=
+ await call('/api/suministros/'+document.getElementById('c-sum').value+'/estado')};
+document.getElementById('r-btn').onclick=async()=>{document.getElementById('r-out').textContent=
+ await call('/api/reportes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+ suministro:document.getElementById('r-sum').value,telefono:document.getElementById('r-tel').value,
+ descripcion:document.getElementById('r-desc').value||undefined})})};
+</script></body></html>

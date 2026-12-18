@@ -1,0 +1,3 @@
+[TC-104] estado=PASSED duración=0.0s
+POST /api/reportes usuario=(sin token) -> HTTP 422 (2.5 ms)
+OK: HTTP 422

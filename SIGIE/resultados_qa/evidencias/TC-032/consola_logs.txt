@@ -1,0 +1,11 @@
+[TC-032] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.6 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 200 (1.4 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.4 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.7 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.6 ms)
+GET /api/suministros/40010001/estado usuario=(sin token) -> HTTP 200 (1.4 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.6 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: CON_SERVICIO
+OK: HTTP 201

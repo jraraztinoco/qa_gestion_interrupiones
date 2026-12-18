@@ -1,0 +1,5 @@
+[TC-063] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.5 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 409 (1.6 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.6 ms)
+OK: HTTP 409 y 201

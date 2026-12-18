@@ -1,0 +1,8 @@
+[TC-070] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.7 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 200 (2.1 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.7 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.6 ms)
+GET /api/notificaciones?interrupcion_id=INT-0001 usuario=despachador1 -> HTTP 200 (1.7 ms)
+OK: setup: interrupción creada en AL-03 (HTTP 201)
+OK: {'CONFIRMADA': 5, 'EN_ATENCION': 5, 'RESTABLECIDA': 5}

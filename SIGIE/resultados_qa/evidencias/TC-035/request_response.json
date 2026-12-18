@@ -1,0 +1,218 @@
+[
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020001",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000001"
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020002",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000002"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020003",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Vinculado",
+      "interrupcion_id": "INT-0001",
+      "seguimiento": "R-000003"
+    },
+    "ms": 1.4
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:15-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/interrupciones/INT-0002/cuadrilla",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "cuadrilla_id": "CU-01"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0002/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "En atención"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "En atención",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0002/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Restablecida"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": false,
+      "cuadrilla": "CU-01",
+      "duracion_min": 0,
+      "estado": "Restablecida",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": "2026-12-17T20:40:15-05:00",
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0002/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Cerrada"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": false,
+      "cuadrilla": "CU-01",
+      "duracion_min": 0,
+      "estado": "Cerrada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": "2026-12-17T20:40:15-05:00",
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/interrupciones/INT-0001/cuadrilla",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "cuadrilla_id": "CU-02"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "ESTADO_INVALIDO",
+        "mensaje": "Solo se asigna en Confirmada o En atención"
+      }
+    },
+    "ms": 1.9
+  },
+  {
+    "solicitud": "POST /api/interrupciones/INT-0002/cuadrilla",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "cuadrilla_id": "CU-02"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_CERRADA",
+        "mensaje": "La interrupción ya no admite cambios"
+      }
+    },
+    "ms": 1.6
+  }
+]

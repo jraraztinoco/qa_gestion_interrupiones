@@ -1,0 +1,19 @@
+[
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40010001",
+      "telefono": "9٨٧٦٥٤٣٢١"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El teléfono debe tener 9 dígitos y empezar con 9"
+      }
+    },
+    "ms": 2.5
+  }
+]

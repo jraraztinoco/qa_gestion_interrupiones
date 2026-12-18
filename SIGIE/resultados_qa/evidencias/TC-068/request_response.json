@@ -1,0 +1,71 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Restablecida"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "TRANSICION_INVALIDA",
+        "mensaje": "No se puede pasar de Confirmada a Restablecida"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "GET /api/auditoria?entidad_id=INT-0001",
+    "usuario": "supervisor1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "items": [
+        {
+          "accion": "CREAR_INTERRUPCION",
+          "antes": null,
+          "despues": {
+            "estado": "Confirmada"
+          },
+          "entidad_id": "INT-0001",
+          "fecha": "2026-12-17T20:40:31-05:00",
+          "id": 1,
+          "usuario": "despachador1"
+        }
+      ],
+      "total": 1
+    },
+    "ms": 1.5
+  }
+]

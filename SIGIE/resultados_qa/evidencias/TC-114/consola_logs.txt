@@ -1,0 +1,4 @@
+[TC-114] estado=PASSED duración=0.47s
+OK: secciones visibles: ['sec-login']
+OK: la sección de reporte no se ve sin sesión
+OK: la tabla no muestra interrupciones

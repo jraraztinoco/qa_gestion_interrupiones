@@ -1,0 +1,7 @@
+[TC-027] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.8 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 200 (1.7 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.6 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.4 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: 240 min, compensable=False

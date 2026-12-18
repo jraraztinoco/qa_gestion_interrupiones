@@ -1,0 +1,16 @@
+[
+  {
+    "solicitud": "GET /api/suministros/４００１０００１/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 404,
+    "respuesta": {
+      "error": {
+        "codigo": "SUMINISTRO_NO_ENCONTRADO",
+        "mensaje": "Suministro no encontrado"
+      }
+    },
+    "ms": 2.6
+  }
+]

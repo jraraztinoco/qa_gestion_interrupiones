@@ -1,0 +1,6 @@
+[TC-036] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.5 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 200 (1.5 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 409 (1.5 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: HTTP 409

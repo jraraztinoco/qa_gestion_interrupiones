@@ -1,0 +1,21 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "operador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:14-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.5
+  }
+]

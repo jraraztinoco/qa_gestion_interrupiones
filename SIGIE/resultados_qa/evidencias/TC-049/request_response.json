@@ -1,0 +1,19 @@
+[
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "99999999",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 404,
+    "respuesta": {
+      "error": {
+        "codigo": "SUMINISTRO_NO_ENCONTRADO",
+        "mensaje": "Suministro no encontrado"
+      }
+    },
+    "ms": 1.8
+  }
+]

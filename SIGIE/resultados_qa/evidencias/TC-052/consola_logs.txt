@@ -1,0 +1,5 @@
+[TC-052] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.7 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.7 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: {'duplicado': False, 'estado': 'Vinculado', 'interrupcion_id': 'INT-0001', 'seguimiento': 'R-000001'}

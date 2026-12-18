@@ -1,0 +1,9 @@
+[TC-056] estado=PASSED duración=0.02s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.6 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.7 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.8 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (4.5 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 409 (2.2 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 409 (1.8 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: 409,409

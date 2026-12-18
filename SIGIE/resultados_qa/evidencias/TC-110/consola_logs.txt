@@ -1,0 +1,2 @@
+[TC-110] estado=PASSED duración=0.56s
+OK: sesión abierta con Enter

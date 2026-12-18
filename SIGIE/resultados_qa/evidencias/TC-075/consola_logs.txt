@@ -1,0 +1,7 @@
+[TC-075] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.8 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.8 ms)
+GET /api/indicadores usuario=supervisor1 -> HTTP 200 (1.4 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: setup: interrupción creada en AL-03 (HTTP 201)
+OK: {'activas': 2, 'clientes_afectados_activos': 15, 'compensables': 0, 'duracion_promedio_min': None}

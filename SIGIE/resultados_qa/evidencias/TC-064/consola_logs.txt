@@ -1,0 +1,10 @@
+[TC-064] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.8 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 200 (1.8 ms)
+PATCH /api/interrupciones/INT-0001/hora-estimada usuario=despachador1 -> HTTP 200 (1.8 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.8 ms)
+GET /api/auditoria?entidad_id=INT-0001 usuario=supervisor1 -> HTTP 200 (1.6 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: ['CREAR_INTERRUPCION', 'ASIGNAR_CUADRILLA', 'CAMBIO_HORA_ESTIMADA', 'CAMBIO_ESTADO']
+OK: usuario y fecha en todos
+OK: antes/después del estado

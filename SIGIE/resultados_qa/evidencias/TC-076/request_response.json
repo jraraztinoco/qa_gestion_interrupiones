@@ -1,0 +1,16 @@
+[
+  {
+    "solicitud": "GET /api/indicadores",
+    "usuario": "supervisor1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "activas": 0,
+      "clientes_afectados_activos": 0,
+      "compensables": 0,
+      "duracion_promedio_min": null
+    },
+    "ms": 2.0
+  }
+]

@@ -1,0 +1,6 @@
+[TC-050] estado=PASSED duración=0.01s
+POST /api/reportes usuario=(sin token) -> HTTP 422 (1.6 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 422 (1.6 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 422 (1.7 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 422 (2.1 ms)
+OK: HTTP [422, 422, 422, 422]

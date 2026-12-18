@@ -1,0 +1,40 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-01",
+      "inicio": "2026-12-20T20:40:31-05:00",
+      "fin": "2026-12-20T20:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FIN_INVALIDO",
+        "mensaje": "El fin debe ser posterior al inicio"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-01",
+      "inicio": "2026-12-20T20:40:31-05:00",
+      "fin": "2026-12-20T19:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FIN_INVALIDO",
+        "mensaje": "El fin debe ser posterior al inicio"
+      }
+    },
+    "ms": 1.7
+  }
+]

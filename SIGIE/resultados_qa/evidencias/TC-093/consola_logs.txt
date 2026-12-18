@@ -1,0 +1,3 @@
+[TC-093] estado=PASSED duración=0.84s
+OK: panel muestra: 409 { "error": { "codigo": "SIN_CUADRILLA", "mensaje": "Asigne una cuadrilla antes de pasar a En atención" } }
+OK: la fila sigue Confirmada

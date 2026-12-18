@@ -1,0 +1,125 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-01",
+      "inicio": "2026-12-23T10:00:00-05:00",
+      "fin": "2026-12-23T14:00:00-05:00"
+    },
+    "reloj_de_prueba": "2026-12-20T10:00:00-05:00",
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "MANTENIMIENTO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": "2026-12-23T14:00:00-05:00",
+      "hora_estimada": "2026-12-23T14:00:00-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-23T10:00:00-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "PROGRAMADA"
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "POST /api/interrupciones/INT-0001/cuadrilla",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "cuadrilla_id": "CU-01"
+    },
+    "reloj_de_prueba": "2026-12-20T10:00:00-05:00",
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "MANTENIMIENTO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": "2026-12-23T14:00:00-05:00",
+      "hora_estimada": "2026-12-23T14:00:00-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-23T10:00:00-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "En atención"
+    },
+    "reloj_de_prueba": "2026-12-23T09:59:00-05:00",
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "AUN_NO_INICIA",
+        "mensaje": "Una programada no pasa a En atención antes de su hora de inicio"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "En atención"
+    },
+    "reloj_de_prueba": "2026-12-23T10:00:00-05:00",
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "MANTENIMIENTO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "En atención",
+      "fin": "2026-12-23T14:00:00-05:00",
+      "hora_estimada": "2026-12-23T14:00:00-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-23T10:00:00-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Restablecida"
+    },
+    "reloj_de_prueba": "2026-12-23T14:00:00-05:00",
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "MANTENIMIENTO",
+      "clientes_afectados": 10,
+      "compensable": false,
+      "cuadrilla": "CU-01",
+      "duracion_min": 240,
+      "estado": "Restablecida",
+      "fin": "2026-12-23T14:00:00-05:00",
+      "hora_estimada": "2026-12-23T14:00:00-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-23T10:00:00-05:00",
+      "motivo": null,
+      "restablecida_en": "2026-12-23T14:00:00-05:00",
+      "tipo": "PROGRAMADA"
+    },
+    "ms": 1.7
+  }
+]

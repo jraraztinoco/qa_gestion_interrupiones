@@ -1,0 +1,3 @@
+[TC-049] estado=PASSED duración=0.0s
+POST /api/reportes usuario=(sin token) -> HTTP 404 (1.8 ms)
+OK: HTTP 404

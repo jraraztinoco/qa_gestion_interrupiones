@@ -1,0 +1,43 @@
+[
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40010001",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000001"
+    },
+    "ms": 1.4
+  },
+  {
+    "solicitud": "GET /api/auditoria?entidad_id=R-000001",
+    "usuario": "supervisor1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "items": [
+        {
+          "accion": "CREAR_REPORTE",
+          "antes": null,
+          "despues": {
+            "suministro": "40010001"
+          },
+          "entidad_id": "R-000001",
+          "fecha": "2026-12-17T20:40:31-05:00",
+          "id": 1,
+          "usuario": "publico"
+        }
+      ],
+      "total": 1
+    },
+    "ms": 1.7
+  }
+]

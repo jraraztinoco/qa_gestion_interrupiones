@@ -1,0 +1,36 @@
+[
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "fantasma",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.6
+  }
+]

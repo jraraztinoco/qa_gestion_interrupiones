@@ -1,0 +1,26 @@
+[
+  {
+    "solicitud": "GET /api/auditoria?entidad_id=R-000001",
+    "usuario": "supervisor1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "items": [
+        {
+          "accion": "CREAR_REPORTE",
+          "antes": null,
+          "despues": {
+            "suministro": "40030001"
+          },
+          "entidad_id": "R-000001",
+          "fecha": "2026-12-17T20:40:23-05:00",
+          "id": 1,
+          "usuario": "operador1"
+        }
+      ],
+      "total": 1
+    },
+    "ms": 2.1
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40010001",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000001"
+    },
+    "ms": 1.6
+  }
+]

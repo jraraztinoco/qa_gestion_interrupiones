@@ -1,0 +1,3 @@
+[TC-090] estado=PASSED duración=0.71s
+OK: panel muestra: 422 { "error": { "codigo": "HORA_ESTIMADA_INVALIDA", "mensaje": "La hora estimada debe ser futura y de máximo 
+OK: no se crea ninguna fila

@@ -1,0 +1,5 @@
+[TC-016] estado=PASSED duración=0.01s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.7 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.6 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (2.3 ms)
+OK: {'duplicado': False, 'estado': 'Vinculado', 'interrupcion_id': 'INT-0001', 'seguimiento': 'R-000003'}

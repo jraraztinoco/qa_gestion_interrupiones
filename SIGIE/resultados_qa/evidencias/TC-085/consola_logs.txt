@@ -1,0 +1,3 @@
+[TC-085] estado=PASSED duración=0.57s
+OK: panel muestra: 401 { "error": { "codigo": "CREDENCIALES_INVALIDAS", "mensaje": "Usuario o clave incorrectos" } }
+OK: permanece en el ingreso

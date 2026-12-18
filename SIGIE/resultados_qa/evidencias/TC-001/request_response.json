@@ -1,0 +1,18 @@
+[
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "expira_en": "2026-12-17T21:40:14-05:00",
+      "rol": "despachador",
+      "token": "***"
+    },
+    "ms": 1.9
+  }
+]

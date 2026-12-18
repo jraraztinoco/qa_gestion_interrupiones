@@ -1,0 +1,4 @@
+[TC-088] estado=PASSED duración=0.65s
+OK: ve todas las secciones
+OK: tras salir solo ve el ingreso
+OK: la tabla queda vacía

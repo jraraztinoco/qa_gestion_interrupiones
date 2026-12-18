@@ -1,0 +1,40 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-99",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T23:40:23-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "ALIMENTADOR_INVALIDO",
+        "mensaje": "Alimentador inexistente"
+      }
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "MAGIA",
+      "hora_estimada": "2026-12-17T23:40:23-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "CAUSA_INVALIDA",
+        "mensaje": "Causa fuera de la lista"
+      }
+    },
+    "ms": 2.6
+  }
+]

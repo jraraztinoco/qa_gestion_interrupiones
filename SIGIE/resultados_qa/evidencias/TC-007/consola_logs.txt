@@ -1,0 +1,7 @@
+[TC-007] estado=PASSED duración=0.01s
+GET /api/indicadores usuario=operador1 -> HTTP 403 (1.5 ms)
+GET /api/auditoria usuario=operador1 -> HTTP 403 (1.5 ms)
+GET /api/indicadores usuario=despachador1 -> HTTP 403 (1.6 ms)
+GET /api/auditoria usuario=despachador1 -> HTTP 403 (1.6 ms)
+GET /api/notificaciones usuario=operador1 -> HTTP 403 (1.5 ms)
+OK: HTTP [403, 403, 403, 403, 403]

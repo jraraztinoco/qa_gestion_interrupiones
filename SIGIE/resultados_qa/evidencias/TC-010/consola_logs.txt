@@ -1,0 +1,6 @@
+[TC-010] estado=PASSED duración=0.01s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.9 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.5 ms)
+GET /api/interrupciones usuario=despachador1 -> HTTP 200 (1.6 ms)
+OK: ambos Abierto
+OK: interrupciones creadas: 0

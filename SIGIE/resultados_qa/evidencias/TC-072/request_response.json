@@ -1,0 +1,194 @@
+[
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020001",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000001"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020002",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000002"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020003",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Vinculado",
+      "interrupcion_id": "INT-0001",
+      "seguimiento": "R-000003"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "GET /api/notificaciones?interrupcion_id=INT-0001",
+    "usuario": "despachador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "items": [],
+      "total": 0
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Confirmada"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-02",
+      "causa": "OTRA",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": null,
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "GET /api/notificaciones?interrupcion_id=INT-0001",
+    "usuario": "despachador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "items": [
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 1,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020001",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 2,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020002",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 3,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020003",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 4,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020004",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 5,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020005",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 6,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020006",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 7,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020007",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 8,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020008",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 9,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020009",
+          "tipo": "CONFIRMADA"
+        },
+        {
+          "canal": "SMS_SIMULADO",
+          "creada_en": "2026-12-17T20:40:31-05:00",
+          "estado": "REGISTRADA",
+          "id": 10,
+          "interrupcion_id": "INT-0001",
+          "suministro": "40020010",
+          "tipo": "CONFIRMADA"
+        }
+      ],
+      "total": 10
+    },
+    "ms": 1.5
+  }
+]

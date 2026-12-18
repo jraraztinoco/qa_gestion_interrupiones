@@ -1,0 +1,9 @@
+[TC-101] estado=PASSED duración=0.02s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.7 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 200 (1.6 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 409 (1.6 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.6 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.7 ms)
+OK: inicio − 1 min: HTTP 409
+OK: en el inicio exacto: HTTP 200
+OK: restablecer: HTTP 200, duracion_min=240

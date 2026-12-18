@@ -1,0 +1,182 @@
+[
+  {
+    "id": "HYP-01",
+    "charter": "01",
+    "dim": "F - Función",
+    "hipotesis": "Si la interrupción ya está Restablecida pero su reporte sigue Vinculado, el cliente cuya luz no volvió no podrá reportar de nuevo",
+    "experimento": "Reportar 40010001 durante una interrupción; restablecer; reportar otra vez 40010001",
+    "senal": "El segundo reporte responde duplicado=true con el seguimiento viejo",
+    "hallazgo": false,
+    "observado": "Tras Restablecida, el nuevo reporte respondió HTTP 201 duplicado=False seguimiento=R-000002 (el original)"
+  },
+  {
+    "id": "HYP-02",
+    "charter": "01",
+    "dim": "T - Tiempo",
+    "hipotesis": "Un reporte Abierto antiguo bloquea para siempre al suministro y nunca cuenta para agrupar",
+    "experimento": "Reportar 40020001 en T0; un día después reportar 40020002, 40020003 y de nuevo 40020001",
+    "senal": "No se crea Probable aunque 3 clientes reporten el mismo día, y 40020001 recibe duplicado=true",
+    "hallazgo": false,
+    "observado": "24 h después: duplicado=False (seguimiento R-000004); interrupciones creadas=1 con 3 suministros distintos reportando"
+  },
+  {
+    "id": "HYP-03",
+    "charter": "01",
+    "dim": "O - Operación",
+    "hipotesis": "Una programada puede pasarse a En atención antes de su hora de inicio y entonces los clientes ven SIN_SERVICIO",
+    "experimento": "Programar a 72 h, asignar cuadrilla, pasar a En atención, consultar un suministro y tratar de restablecer",
+    "senal": "estado_servicio SIN_SERVICIO 72 h antes del inicio y una duración medida incoherente al restablecer",
+    "hallazgo": false,
+    "observado": "En atención 72 h antes del inicio: HTTP 409 (AUN_NO_INICIA); el cliente ve CORTE_PROGRAMADO; restablecer: HTTP 409, duracion_min=None"
+  },
+  {
+    "id": "HYP-04",
+    "charter": "01",
+    "dim": "D - Datos",
+    "hipotesis": "Cualquiera puede provocar una interrupción Probable (y que 10 clientes vean SIN_SERVICIO) con 3 reportes anónimos falsos",
+    "experimento": "Sin token, enviar 3 reportes con teléfonos inventados de AL-02 y consultar un cuarto suministro",
+    "senal": "Un suministro no reportado pasa a SIN_SERVICIO sin ninguna validación del titular",
+    "hallazgo": true,
+    "observado": "40020009 (sin reporte propio) muestra SIN_SERVICIO / Probable"
+  },
+  {
+    "id": "HYP-05",
+    "charter": "01",
+    "dim": "T - Tiempo",
+    "hipotesis": "Dos despachadores creando a la vez la interrupción del mismo alimentador generan duplicados",
+    "experimento": "10 POST simultáneos de interrupción en AL-01",
+    "senal": "Más de un HTTP 201",
+    "hallazgo": false,
+    "observado": "1 de 10 respondieron HTTP 201 (resto: [409])"
+  },
+  {
+    "id": "HYP-06",
+    "charter": "02",
+    "dim": "F - Función",
+    "hipotesis": "El bloqueo por intentos permite distinguir usuarios existentes de inexistentes",
+    "experimento": "5 claves erróneas para despachador1 y 5 para 'fantasma'; luego un sexto intento en cada uno",
+    "senal": "despachador1 responde 423 y fantasma 401",
+    "hallazgo": false,
+    "observado": "sexto intento: despachador1 → HTTP 423; fantasma → HTTP 423"
+  },
+  {
+    "id": "HYP-07",
+    "charter": "02",
+    "dim": "T - Tiempo",
+    "hipotesis": "Un atacante anónimo puede bloquear a un supervisor legítimo",
+    "experimento": "5 claves erróneas para supervisor1 desde un cliente sin sesión; luego login legítimo",
+    "senal": "El supervisor con su clave correcta recibe 423",
+    "hallazgo": true,
+    "observado": "login legítimo tras 5 intentos ajenos → HTTP 423"
+  },
+  {
+    "id": "HYP-08",
+    "charter": "02",
+    "dim": "S - Estructura",
+    "hipotesis": "Un token emitido antes del bloqueo sigue funcionando",
+    "experimento": "Login; 5 fallos; usar el token anterior",
+    "senal": "El token sigue dando HTTP 200 con la cuenta bloqueada",
+    "hallazgo": false,
+    "observado": "token previo con la cuenta bloqueada → HTTP 401"
+  },
+  {
+    "id": "HYP-09",
+    "charter": "02",
+    "dim": "F - Función",
+    "hipotesis": "Un operador puede escalar privilegios agregando campos extra al cuerpo",
+    "experimento": "POST /interrupciones como operador con rol=supervisor y usuario=supervisor1 en el cuerpo",
+    "senal": "HTTP distinto de 403",
+    "hallazgo": false,
+    "observado": "HTTP 403"
+  },
+  {
+    "id": "HYP-10",
+    "charter": "03",
+    "dim": "D - Datos",
+    "hipotesis": "La validación de teléfono acepta dígitos Unicode no latinos",
+    "experimento": "Reportar con teléfono '9' + 8 dígitos arábigo-índicos",
+    "senal": "HTTP 201 en lugar de 422",
+    "hallazgo": false,
+    "observado": "teléfono con dígitos Unicode → HTTP 422"
+  },
+  {
+    "id": "HYP-11",
+    "charter": "03",
+    "dim": "D - Datos",
+    "hipotesis": "El suministro con dígitos de ancho completo se valida como formato correcto (404) en vez de rechazarse (422)",
+    "experimento": "Consultar el suministro '４００１０００１'",
+    "senal": "HTTP 404 en lugar de 422",
+    "hallazgo": false,
+    "observado": "HTTP 422 {'error': {'codigo': 'FORMATO_INVALIDO', 'mensaje': 'El suministro debe tener 8 dígitos numéricos'}}"
+  },
+  {
+    "id": "HYP-12",
+    "charter": "03",
+    "dim": "D - Datos",
+    "hipotesis": "No hay límite de tamaño del cuerpo de la petición",
+    "experimento": "POST /reportes con cuerpo JSON de 5 MB",
+    "senal": "El servidor lo procesa (422) en lugar de rechazarlo con 413",
+    "hallazgo": false,
+    "observado": "cuerpo de 5 MB → HTTP 413"
+  },
+  {
+    "id": "HYP-13",
+    "charter": "03",
+    "dim": "F - Función",
+    "hipotesis": "Una descripción con HTML o comillas se guarda y se devuelve sin escapar en la UI",
+    "experimento": "Reportar con descripción '<img src=x onerror=alert(1)>' y revisar la UI y la respuesta",
+    "senal": "La UI ejecuta o interpreta el HTML",
+    "hallazgo": false,
+    "observado": "API HTTP 201; diálogos de script disparados en la UI: 0"
+  },
+  {
+    "id": "HYP-14",
+    "charter": "04",
+    "dim": "T - Tiempo",
+    "hipotesis": "Si el token vence con el panel abierto, la lista se vacía sin avisar que la sesión terminó",
+    "experimento": "Ingresar, registrar una interrupción, vencer los tokens y pulsar Actualizar lista",
+    "senal": "La tabla queda vacía y el panel no muestra ningún aviso 401",
+    "hallazgo": false,
+    "observado": "Tras vencer el token: filas=0; aviso al usuario: 'Su sesión venció. Ingrese nuevamente.'; vuelve al ingreso=True"
+  },
+  {
+    "id": "HYP-15",
+    "charter": "04",
+    "dim": "O - Operación",
+    "hipotesis": "Un doble clic en Registrar envía dos solicitudes y el panel puede mostrar el error de la segunda aunque la primera haya creado la interrupción",
+    "experimento": "Doble clic rápido en Registrar con datos válidos",
+    "senal": "Se crea 1 interrupción pero el panel termina mostrando 409 INTERRUPCION_ACTIVA_EXISTENTE",
+    "hallazgo": false,
+    "observado": "Filas creadas=1; el panel muestra '201 {' (la creación sí ocurrió)"
+  },
+  {
+    "id": "HYP-16",
+    "charter": "04",
+    "dim": "S - Estructura",
+    "hipotesis": "Al recargar la página (F5) se pierde la sesión porque el token solo vive en memoria",
+    "experimento": "Ingresar y recargar la página",
+    "senal": "Vuelve la pantalla de ingreso y hay que escribir las credenciales de nuevo",
+    "hallazgo": false,
+    "observado": "Tras recargar: ingreso visible=False, sesión visible=True"
+  },
+  {
+    "id": "HYP-17",
+    "charter": "04",
+    "dim": "O - Operación",
+    "hipotesis": "Con solo teclado, pulsar Enter en la clave no inicia sesión",
+    "experimento": "Escribir usuario y clave y pulsar Enter",
+    "senal": "No se abre la sesión",
+    "hallazgo": false,
+    "observado": "Tras Enter: sesión abierta=True"
+  },
+  {
+    "id": "HYP-18",
+    "charter": "04",
+    "dim": "P - Plataforma",
+    "hipotesis": "En un celular (375 px) la tabla de interrupciones obliga a desplazar la pantalla horizontalmente",
+    "experimento": "Ingresar con ventana de 375 px y registrar una interrupción",
+    "senal": "El ancho del documento es mayor que el de la pantalla",
+    "hallazgo": false,
+    "observado": "Ancho del contenido=375px frente a pantalla de 375px"
+  }
+]

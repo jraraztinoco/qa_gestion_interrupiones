@@ -1,0 +1,2 @@
+[TC-082] estado=PASSED duración=0.56s
+OK: portal muestra seguimiento: 201 { "duplicado": false, "estado": "Abierto", "interrupcion_id": null, "seguimiento": "R-000001" }

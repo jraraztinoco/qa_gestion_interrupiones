@@ -1,0 +1,98 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-02",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-02",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:31-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "GET /api/auditoria?entidad_id=INT-0001",
+    "usuario": "supervisor1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "items": [
+        {
+          "accion": "CREAR_INTERRUPCION",
+          "antes": null,
+          "despues": {
+            "estado": "Confirmada"
+          },
+          "entidad_id": "INT-0001",
+          "fecha": "2026-12-17T20:40:31-05:00",
+          "id": 1,
+          "usuario": "despachador1"
+        }
+      ],
+      "total": 1
+    },
+    "ms": 1.3
+  },
+  {
+    "solicitud": "GET /api/auditoria",
+    "usuario": "despachador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.7
+  }
+]

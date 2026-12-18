@@ -1,0 +1,3 @@
+[TC-116] estado=PASSED duración=0.88s
+OK: 40010001 con servicio
+OK: 40020001 sin servicio

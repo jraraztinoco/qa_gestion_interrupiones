@@ -1,0 +1,99 @@
+[
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020001",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": "2026-12-20T10:00:00-05:00",
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000001"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020002",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": "2026-12-21T10:00:00-05:00",
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000002"
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020003",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": "2026-12-21T10:00:00-05:00",
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000003"
+    },
+    "ms": 2.0
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020001",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": "2026-12-21T10:00:00-05:00",
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Vinculado",
+      "interrupcion_id": "INT-0001",
+      "seguimiento": "R-000004"
+    },
+    "ms": 2.0
+  },
+  {
+    "solicitud": "GET /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": null,
+    "reloj_de_prueba": "2026-12-21T10:00:00-05:00",
+    "http": 200,
+    "respuesta": {
+      "items": [
+        {
+          "alimentador": "AL-02",
+          "causa": "OTRA",
+          "clientes_afectados": 10,
+          "compensable": null,
+          "cuadrilla": null,
+          "duracion_min": null,
+          "estado": "Probable",
+          "fin": null,
+          "hora_estimada": null,
+          "id": "INT-0001",
+          "inicio": "2026-12-21T10:00:00-05:00",
+          "motivo": null,
+          "restablecida_en": null,
+          "tipo": "NO_PROGRAMADA"
+        }
+      ],
+      "total": 1
+    },
+    "ms": 1.8
+  }
+]

@@ -1,0 +1,6 @@
+[TC-041] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.6 ms)
+GET /api/suministros/40010003/estado usuario=(sin token) -> HTTP 200 (1.8 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: {'estado_interrupcion': 'Confirmada', 'estado_servicio': 'SIN_SERVICIO', 'hora_estimada': '2026-12-17T23:40:23-05:00', 'suministro': '40010003', 'tipo': 'NO_PROGRAMADA'}
+OK: hora 2026-12-17T23:40:23-05:00

@@ -1,0 +1,172 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:15-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Cancelada"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "MOTIVO_OBLIGATORIO",
+        "mensaje": "La cancelación exige motivo"
+      }
+    },
+    "ms": 1.3
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Cancelada",
+      "motivo": "Falsa alarma"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Cancelada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": "Falsa alarma",
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.4
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-02",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:15-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-02",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones/INT-0002/cuadrilla",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "cuadrilla_id": "CU-02"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-02",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-02",
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0002/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "En atención"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-02",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-02",
+      "duracion_min": null,
+      "estado": "En atención",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:15-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-17T20:40:15-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0002/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Cancelada",
+      "motivo": "Falsa alarma"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "TRANSICION_INVALIDA",
+        "mensaje": "No se puede pasar de En atención a Cancelada"
+      }
+    },
+    "ms": 1.5
+  }
+]

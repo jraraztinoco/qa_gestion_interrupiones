@@ -1,0 +1,3 @@
+[TC-086] estado=PASSED duración=0.99s
+OK: panel muestra: 423 { "error": { "codigo": "CUENTA_BLOQUEADA", "mensaje": "Cuenta bloqueada temporalmente" } }
+OK: no se abre la sesión

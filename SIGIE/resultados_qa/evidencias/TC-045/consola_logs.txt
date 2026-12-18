@@ -1,0 +1,6 @@
+[TC-045] estado=PASSED duración=0.01s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.6 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.6 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (2.0 ms)
+GET /api/suministros/40020004/estado usuario=(sin token) -> HTTP 200 (1.9 ms)
+OK: {'estado_interrupcion': 'Probable', 'estado_servicio': 'SIN_SERVICIO', 'hora_estimada': None, 'suministro': '40020004', 'tipo': 'NO_PROGRAMADA'}

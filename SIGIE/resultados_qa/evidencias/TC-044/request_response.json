@@ -1,0 +1,44 @@
+[
+  {
+    "solicitud": "GET /api/suministros/99999999/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 404,
+    "respuesta": {
+      "error": {
+        "codigo": "SUMINISTRO_NO_ENCONTRADO",
+        "mensaje": "Suministro no encontrado"
+      }
+    },
+    "ms": 1.4
+  },
+  {
+    "solicitud": "GET /api/suministros/1234567/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "GET /api/suministros/ABCDEFGH/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.4
+  }
+]

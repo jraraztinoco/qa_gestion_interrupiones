@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIGIE · LuzAndina</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;max-width:1000px;margin:1.2rem auto;padding:0 .8rem;color:#12263f;font-size:14px}
+h1{color:#0b3d91;font-size:1.3rem}h2{font-size:1.05rem;margin:.2rem 0 .5rem}
+section{border:1px solid #cbd5e1;border-radius:8px;padding:.8rem 1rem;margin:.8rem 0}
+input,select,button,textarea{padding:.4rem;margin:.15rem 0;font-size:.95rem;max-width:100%}
+button{background:#0b3d91;color:#fff;border:0;border-radius:6px;cursor:pointer}button.sec{background:#64748b}button:disabled{opacity:.5;cursor:wait}
+.tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px}td,th{border:1px solid #e2e8f0;padding:.3rem .45rem;text-align:left;font-size:.85rem}th{background:#f1f5f9}
+tbody tr{cursor:pointer}tbody tr:hover{background:#eef2f7}
+pre{background:#f1f5f9;padding:.6rem;border-radius:6px;white-space:pre-wrap;word-break:break-word;margin:.4rem 0}
+.hide{display:none}.badge{background:#f2a900;color:#12263f;border-radius:10px;padding:.1rem .6rem;font-weight:600}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
+#aviso{background:#fde8e8;border:1px solid #d64545;color:#7a1f1f;border-radius:6px;padding:.5rem .8rem;margin:.6rem 0}
+</style></head><body>
+<h1>LuzAndina · Sistema de gestión de interrupciones eléctricas</h1>
+<div id="aviso" class="hide" role="alert"></div>
+
+<section id="sec-login"><h2>Iniciar sesión</h2>
+<form id="l-form" class="row"><input id="l-user" placeholder="Usuario" autocomplete="username"><input id="l-pass" type="password" placeholder="Clave" autocomplete="current-password">
+<button id="l-btn" type="submit">Ingresar</button></form></section>
+
+<section id="sec-sesion" class="hide"><span>Sesión: <b id="s-user"></b> · rol <span class="badge" id="s-rol"></span></span>
+<button class="sec" id="s-salir">Cerrar sesión</button></section>
+
+<section id="sec-msg"><h2>Último resultado</h2><pre id="msg">Sin operaciones</pre></section>
+
+<section id="sec-reporte" class="hide"><h2>Reportar un corte o consultar un suministro (todos los perfiles)</h2>
+<div class="row"><input id="pc-sum" placeholder="N.º de suministro (8 dígitos)" maxlength="8" size="22"><button id="pc-btn" class="sec">Consultar estado</button></div>
+<pre id="pc-out"></pre>
+<div class="row"><input id="pr-sum" placeholder="N.º de suministro (8 dígitos)" maxlength="8" size="22">
+<input id="pr-tel" placeholder="Teléfono (9 dígitos)" maxlength="9" size="16">
+<input id="pr-desc" placeholder="Descripción (opcional)" maxlength="200" size="30"><button id="pr-btn">Reportar corte</button></div>
+<pre id="pr-out"></pre></section>
+
+<section id="sec-crear" class="hide"><h2>Registrar interrupción (despachador / supervisor)</h2>
+<div class="row">
+<select id="n-tipo"><option value="NO_PROGRAMADA">No programada</option><option value="PROGRAMADA">Programada</option></select>
+<input id="n-alim" placeholder="Alimentador (AL-01)" size="12">
+<select id="n-causa"><option>FALLA_EQUIPO</option><option>CLIMA</option><option>ACCIDENTE_TERCEROS</option><option>SOBRECARGA</option><option>OTRA</option></select>
+<label>Inicio <input id="n-inicio" type="datetime-local"></label>
+<label>Fin / hora estimada <input id="n-fin" type="datetime-local"></label>
+<button id="n-btn">Registrar</button></div></section>
+
+<section id="sec-lista" class="hide"><h2>Interrupciones <small>(clic en una fila para ver el detalle)</small></h2>
+<div class="row"><select id="f-estado"><option value="">Todos los estados</option><option>Probable</option><option>Confirmada</option><option>En atención</option><option>Restablecida</option><option>Cerrada</option><option>Cancelada</option></select>
+<input id="f-alim" placeholder="Alimentador (opcional)" size="14">
+<button id="f-btn" class="sec">Actualizar lista</button></div>
+<div class="tabla"><table><thead><tr><th>ID</th><th>Tipo</th><th>Alim.</th><th>Estado</th><th>Cuadrilla</th><th>Clientes</th><th>Duración</th><th>Compensable</th></tr></thead><tbody id="tbody"></tbody></table></div>
+<pre id="d-out" class="hide"></pre></section>
+
+<section id="sec-cuad" class="hide"><h2>Cuadrillas</h2>
+<button id="cu-btn" class="sec">Ver cuadrillas</button><pre id="cu-out"></pre></section>
+
+<section id="sec-gestion" class="hide"><h2>Gestionar interrupción</h2>
+<div class="row"><input id="g-id" placeholder="ID (INT-0001)" size="12">
+<select id="g-cuad"><option>CU-01</option><option>CU-02</option><option>CU-03</option></select><button id="g-asignar">Asignar cuadrilla</button></div>
+<div class="row"><select id="g-estado"><option>Confirmada</option><option>En atención</option><option>Restablecida</option><option>Cerrada</option><option>Cancelada</option></select>
+<input id="g-motivo" placeholder="Motivo (obligatorio al cancelar)"><button id="g-cambiar">Cambiar estado</button></div>
+<div class="row"><label>Nueva hora estimada <input id="g-eta" type="datetime-local"></label><button id="g-eta-btn">Cambiar hora estimada</button></div></section>
+
+<section id="sec-notif" class="hide"><h2>Notificaciones</h2>
+<div class="row"><input id="no-sum" placeholder="Suministro (opcional)" size="14"><input id="no-int" placeholder="ID interrupción (opcional)" size="14"><button id="no-btn" class="sec">Ver notificaciones</button></div>
+<pre id="no-out"></pre></section>
+
+<section id="sec-sup" class="hide"><h2>Supervisión (solo supervisor)</h2>
+<div class="row"><button id="i-btn" class="sec">Ver indicadores</button><input id="a-id" placeholder="ID de interrupción (opcional)"><button id="a-btn" class="sec">Ver auditoría</button></div>
+<pre id="sup-out"></pre></section>
+
+<script>
+const $=id=>document.getElementById(id);
+let TOKEN=null,ROL=null,USER=null;
+const show=(id,v)=>$(id).classList.toggle('hide',!v);
+const lima=v=>v?v+":00-05:00":undefined;
+const guardar=()=>{try{sessionStorage.setItem('sigie',JSON.stringify({TOKEN,ROL,USER}))}catch(e){}};
+const limpiar=()=>{try{sessionStorage.removeItem('sigie')}catch(e){}};
+function sesionVencida(){TOKEN=ROL=USER=null;limpiar();$('tbody').innerHTML='';$('d-out').classList.add('hide');
+ $('aviso').textContent='Su sesión venció. Ingrese nuevamente.';show('aviso',true);vista()}
+async function api(m,u,b,mostrar=true){
+ const r=await fetch(u,{method:m,headers:Object.assign({'Content-Type':'application/json'},TOKEN?{Authorization:'Bearer '+TOKEN}:{}),body:b?JSON.stringify(b):undefined});
+ const j=await r.json().catch(()=>({}));
+ if(r.status===401&&TOKEN&&!u.includes('/auth/login')){sesionVencida();return{s:401,j}}
+ if(mostrar)$('msg').textContent=r.status+" "+JSON.stringify(j,null,2);
+ return{s:r.status,j}}
+// Cada acción se bloquea mientras está en curso: evita el doble clic (D-27)
+function accion(id,fn){$(id).onclick=async()=>{const b=$(id);if(b.disabled)return;b.disabled=true;try{await fn()}finally{b.disabled=false}}}
+function vista(){const auth=!!TOKEN;show('sec-login',!auth);show('sec-sesion',auth);
+ show('sec-lista',auth);show('sec-reporte',auth);show('sec-cuad',auth);show('sec-crear',auth&&ROL!=='operador');show('sec-gestion',auth&&ROL!=='operador');
+ show('sec-notif',auth&&ROL!=='operador');show('sec-sup',auth&&ROL==='supervisor');
+ if(auth){$('s-user').textContent=USER;$('s-rol').textContent=ROL}}
+$('l-form').onsubmit=async(e)=>{e.preventDefault();const b=$('l-btn');if(b.disabled)return;b.disabled=true;
+ try{const r=await api('POST','/api/auth/login',{usuario:$('l-user').value,clave:$('l-pass').value});
+  if(r.s===200){TOKEN=r.j.token;ROL=r.j.rol;USER=$('l-user').value;$('l-pass').value='';guardar();show('aviso',false);
+   $('msg').textContent="200 Sesión iniciada · rol "+ROL;vista();listar()}}finally{b.disabled=false}};
+$('s-salir').onclick=()=>{TOKEN=ROL=USER=null;limpiar();$('l-pass').value='';$('tbody').innerHTML='';$('d-out').classList.add('hide');$('pc-out').textContent='';$('pr-out').textContent='';show('aviso',false);$('msg').textContent='Sesión cerrada';vista()};
+async function listar(){const q=[];if($('f-estado').value)q.push('estado='+encodeURIComponent($('f-estado').value));
+ if($('f-alim').value)q.push('alimentador='+encodeURIComponent($('f-alim').value));
+ const r=await api('GET','/api/interrupciones'+(q.length?'?'+q.join('&'):''),null,false);if(r.s!==200)return;
+ $('tbody').innerHTML=(r.j.items||[]).map(i=>`<tr data-id="${i.id}"><td>${i.id}</td><td>${i.tipo}</td><td>${i.alimentador}</td><td class="est">${i.estado}</td><td>${i.cuadrilla||'-'}</td><td>${i.clientes_afectados}</td><td>${i.duracion_min??'-'}</td><td>${i.compensable?'Sí':'No'}</td></tr>`).join('')}
+$('tbody').onclick=async(e)=>{const tr=e.target.closest('tr');if(!tr)return;const id=tr.dataset.id;$('g-id').value=id;
+ const r=await api('GET','/api/interrupciones/'+id,null,false);if(r.s!==200)return;
+ $('d-out').textContent='Detalle '+id+'\n'+JSON.stringify(r.j,null,1);show('d-out',true)};
+accion('pc-btn',async()=>{const r=await api('GET','/api/suministros/'+encodeURIComponent($('pc-sum').value)+'/estado',null,false);
+ if(r.s!==401)$('pc-out').textContent=r.s+" "+JSON.stringify(r.j,null,1)});
+accion('pr-btn',async()=>{const b={suministro:$('pr-sum').value,telefono:$('pr-tel').value};if($('pr-desc').value)b.descripcion=$('pr-desc').value;
+ const r=await api('POST','/api/reportes',b,false);if(r.s!==401){$('pr-out').textContent=r.s+" "+JSON.stringify(r.j,null,1);if(r.s===201)await listar()}});
+accion('f-btn',listar);
+accion('cu-btn',async()=>{const r=await api('GET','/api/cuadrillas',null,false);if(r.s===200)$('cu-out').textContent=r.j.items.map(c=>c.id+': '+c.estado).join('\n')});
+accion('n-btn',async()=>{const t=$('n-tipo').value;const b={tipo:t,alimentador:$('n-alim').value};
+ if(t==='NO_PROGRAMADA'){b.causa=$('n-causa').value;b.hora_estimada=lima($('n-fin').value);if($('n-inicio').value)b.inicio=lima($('n-inicio').value)}
+ else{b.inicio=lima($('n-inicio').value);b.fin=lima($('n-fin').value)}
+ const r=await api('POST','/api/interrupciones',b);if(r.s===201)await listar()});
+accion('g-asignar',async()=>{const r=await api('POST','/api/interrupciones/'+$('g-id').value+'/cuadrilla',{cuadrilla_id:$('g-cuad').value});if(r.s===200)await listar()});
+accion('g-cambiar',async()=>{const b={estado:$('g-estado').value};if($('g-motivo').value)b.motivo=$('g-motivo').value;
+ const r=await api('PATCH','/api/interrupciones/'+$('g-id').value+'/estado',b);if(r.s===200)await listar()});
+accion('g-eta-btn',async()=>{const r=await api('PATCH','/api/interrupciones/'+$('g-id').value+'/hora-estimada',{hora_estimada:lima($('g-eta').value)});if(r.s===200)await listar()});
+accion('no-btn',async()=>{const q=[];if($('no-sum').value)q.push('suministro='+$('no-sum').value);if($('no-int').value)q.push('interrupcion_id='+$('no-int').value);
+ const r=await api('GET','/api/notificaciones'+(q.length?'?'+q.join('&'):''));
+ if(r.s!==401)$('no-out').textContent=r.s+" · total "+(r.j.total??'-')+"\n"+JSON.stringify((r.j.items||[]).slice(0,5),null,1)});
+accion('i-btn',async()=>{const r=await api('GET','/api/indicadores');if(r.s!==401)$('sup-out').textContent=r.s+" "+JSON.stringify(r.j,null,1)});
+accion('a-btn',async()=>{const q=$('a-id').value?'?entidad_id='+$('a-id').value:'';const r=await api('GET','/api/auditoria'+q);
+ if(r.s!==401)$('sup-out').textContent=r.s+" · total "+(r.j.total??'-')+"\n"+JSON.stringify((r.j.items||[]).slice(-5),null,1)});
+// Conserva la sesión al recargar la página mientras la pestaña siga abierta (D-27)
+try{const g=JSON.parse(sessionStorage.getItem('sigie')||'null');if(g&&g.TOKEN){TOKEN=g.TOKEN;ROL=g.ROL;USER=g.USER;vista();listar()}}catch(e){}
+</script></body></html>

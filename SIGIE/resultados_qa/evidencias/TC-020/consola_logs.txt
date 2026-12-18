@@ -1,0 +1,5 @@
+[TC-020] estado=PASSED duración=0.0s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.6 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 409 (1.4 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: HTTP 409 {'error': {'codigo': 'SIN_CUADRILLA', 'mensaje': 'Asigne una cuadrilla antes de pasar a En atención'}}

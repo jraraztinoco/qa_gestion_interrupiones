@@ -1,0 +1,2 @@
+[TC-111] estado=PASSED duración=0.68s
+OK: ancho del contenido 375 px frente a pantalla de 375 px

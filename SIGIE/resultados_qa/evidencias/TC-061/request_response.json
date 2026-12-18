@@ -1,0 +1,50 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-01",
+      "inicio": "2026-12-23T10:00:00-05:00",
+      "fin": "2026-12-23T22:00:00-05:00"
+    },
+    "reloj_de_prueba": "2026-12-20T10:00:00-05:00",
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "MANTENIMIENTO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": "2026-12-23T22:00:00-05:00",
+      "hora_estimada": "2026-12-23T22:00:00-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-23T10:00:00-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-01",
+      "inicio": "2026-12-23T10:00:00-05:00",
+      "fin": "2026-12-23T22:01:00-05:00"
+    },
+    "reloj_de_prueba": "2026-12-20T10:00:00-05:00",
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "DURACION_EXCEDIDA",
+        "mensaje": "La duración máxima es de 12 h"
+      }
+    },
+    "ms": 1.7
+  }
+]

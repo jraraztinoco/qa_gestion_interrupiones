@@ -1,0 +1,8 @@
+[TC-066] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.6 ms)
+PUT /api/auditoria usuario=supervisor1 -> HTTP 405 (1.4 ms)
+PUT /api/interrupciones/INT-0001 usuario=supervisor1 -> HTTP 405 (1.4 ms)
+DELETE /api/auditoria usuario=supervisor1 -> HTTP 405 (1.7 ms)
+DELETE /api/interrupciones/INT-0001 usuario=supervisor1 -> HTTP 405 (1.5 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: HTTP [405, 405, 405, 405]

@@ -1,0 +1,175 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020001",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000001"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020002",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Abierto",
+      "interrupcion_id": null,
+      "seguimiento": "R-000002"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "40020003",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "duplicado": false,
+      "estado": "Vinculado",
+      "interrupcion_id": "INT-0002",
+      "seguimiento": "R-000003"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-03",
+      "inicio": "2026-12-20T20:40:31-05:00",
+      "fin": "2026-12-21T00:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-03",
+      "causa": "MANTENIMIENTO",
+      "clientes_afectados": 5,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": "2026-12-21T00:40:31-05:00",
+      "hora_estimada": "2026-12-21T00:40:31-05:00",
+      "id": "INT-0003",
+      "inicio": "2026-12-20T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "PROGRAMADA"
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/hora-estimada",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "hora_estimada": "2026-12-17T19:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "HORA_ESTIMADA_INVALIDA",
+        "mensaje": "La hora estimada debe ser futura y de máximo 24 h"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/hora-estimada",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "hora_estimada": "2026-12-18T21:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "HORA_ESTIMADA_INVALIDA",
+        "mensaje": "La hora estimada debe ser futura y de máximo 24 h"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0002/hora-estimada",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "hora_estimada": "2026-12-17T23:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "ESTADO_INVALIDO",
+        "mensaje": "Solo en Confirmada o En atención"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0003/hora-estimada",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "hora_estimada": "2026-12-17T23:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "OPERACION_NO_PERMITIDA",
+        "mensaje": "No se modifica la hora de una programada"
+      }
+    },
+    "ms": 1.6
+  }
+]

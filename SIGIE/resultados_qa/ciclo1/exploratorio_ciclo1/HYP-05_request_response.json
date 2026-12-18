@@ -1,0 +1,202 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T22:18:19-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T19:18:19-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 4.3
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 5.7
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 7.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 8.1
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 5.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 11.8
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 12.4
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 4.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 17.4
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-17T22:18:19-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "INTERRUPCION_ACTIVA_EXISTENTE",
+        "mensaje": "El alimentador ya tiene una interrupción activa"
+      }
+    },
+    "ms": 10.8
+  }
+]

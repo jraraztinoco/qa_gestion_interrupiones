@@ -1,0 +1,3 @@
+[TC-107] estado=PASSED duración=0.68s
+OK: aviso: Su sesión venció. Ingrese nuevamente.
+OK: vuelve al ingreso

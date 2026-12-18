@@ -1,0 +1,4 @@
+[TC-058] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=(sin token) -> HTTP 401 (1.4 ms)
+POST /api/interrupciones usuario=operador1 -> HTTP 403 (2.0 ms)
+OK: HTTP [401, 403]

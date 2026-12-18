@@ -1,0 +1,3 @@
+[TC-005] estado=PASSED duración=0.0s
+GET /api/interrupciones usuario=(token manual) -> HTTP 401 (1.3 ms)
+OK: HTTP 401

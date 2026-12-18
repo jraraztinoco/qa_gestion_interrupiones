@@ -1,0 +1,3 @@
+[TC-108] estado=PASSED duración=1.6s
+OK: el panel muestra: 201 { "alimentador": "AL-01", "causa": "FALLA_EQUIPO", "clie
+OK: una sola interrupción en la lista

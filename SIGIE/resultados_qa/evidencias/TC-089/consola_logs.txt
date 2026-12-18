@@ -1,0 +1,3 @@
+[TC-089] estado=PASSED duración=0.71s
+OK: panel muestra: 201 { "alimentador": "AL-01", "causa": "FALLA_EQUIPO", "clientes_afectados": 10, "compensable": null, "cuadril
+OK: fila: INT-0001 NO_PROGRAMADA AL-01 Confirmada - 10 - No

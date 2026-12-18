@@ -1,0 +1,4 @@
+[TC-065] estado=PASSED duración=0.0s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.4 ms)
+GET /api/auditoria?entidad_id=R-000001 usuario=supervisor1 -> HTTP 200 (1.7 ms)
+OK: [{'accion': 'CREAR_REPORTE', 'antes': None, 'despues': {'suministro': '40010001'}, 'entidad_id': 'R-000001', 'fecha': '2026-12-17T20:40:31-05:00', 'id': 1, 'usuario': 'publico'}]

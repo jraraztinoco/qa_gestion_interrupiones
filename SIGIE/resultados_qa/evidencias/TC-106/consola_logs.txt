@@ -1,0 +1,5 @@
+[TC-106] estado=PASSED duración=0.0s
+POST /api/reportes usuario=(sin token) -> HTTP 422 (2.2 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 413 (2.2 ms)
+OK: 16.384 bytes: HTTP 422
+OK: 16.385 bytes: HTTP 413

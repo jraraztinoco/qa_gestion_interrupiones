@@ -1,0 +1,13 @@
+[TC-035] estado=PASSED duración=0.02s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.7 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.5 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.4 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.5 ms)
+POST /api/interrupciones/INT-0002/cuadrilla usuario=despachador1 -> HTTP 200 (1.6 ms)
+PATCH /api/interrupciones/INT-0002/estado usuario=despachador1 -> HTTP 200 (1.7 ms)
+PATCH /api/interrupciones/INT-0002/estado usuario=despachador1 -> HTTP 200 (1.7 ms)
+PATCH /api/interrupciones/INT-0002/estado usuario=despachador1 -> HTTP 200 (1.5 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 409 (1.9 ms)
+POST /api/interrupciones/INT-0002/cuadrilla usuario=despachador1 -> HTTP 409 (1.6 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: 409,409

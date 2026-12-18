@@ -1,0 +1,7 @@
+[TC-012] estado=PASSED duración=0.01s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.5 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 200 (1.5 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 200 (1.5 ms)
+GET /api/interrupciones usuario=despachador1 -> HTTP 200 (1.5 ms)
+OK: HTTP [201, 200, 200]
+OK: interrupciones: 0

@@ -1,0 +1,101 @@
+[
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 2.0
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.4
+  },
+  {
+    "solicitud": "GET /api/interrupciones",
+    "usuario": "(token manual)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "NO_AUTENTICADO",
+        "mensaje": "Token ausente, inválido o vencido"
+      }
+    },
+    "ms": 1.4
+  }
+]

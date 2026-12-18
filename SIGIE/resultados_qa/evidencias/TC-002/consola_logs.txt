@@ -1,0 +1,5 @@
+[TC-002] estado=PASSED duración=0.0s
+POST /api/auth/login usuario=(sin token) -> HTTP 401 (1.7 ms)
+POST /api/auth/login usuario=(sin token) -> HTTP 401 (1.6 ms)
+OK: HTTP 401 y 401
+OK: mismo cuerpo de error (no permite enumerar usuarios)

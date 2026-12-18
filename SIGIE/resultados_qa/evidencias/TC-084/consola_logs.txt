@@ -1,0 +1,4 @@
+[TC-084] estado=PASSED duración=1.13s
+OK: rol mostrado: despachador
+OK: ve crear, gestionar, notificaciones y lista
+OK: no ve supervisión ni el formulario de login

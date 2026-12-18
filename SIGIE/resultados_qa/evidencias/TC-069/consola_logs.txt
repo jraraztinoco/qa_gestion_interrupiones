@@ -1,0 +1,5 @@
+[TC-069] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.7 ms)
+GET /api/notificaciones?interrupcion_id=INT-0001 usuario=despachador1 -> HTTP 200 (1.6 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: 10 notificaciones

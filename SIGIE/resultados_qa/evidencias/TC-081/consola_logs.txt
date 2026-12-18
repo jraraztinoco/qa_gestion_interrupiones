@@ -1,0 +1,2 @@
+[TC-081] estado=PASSED duración=0.51s
+OK: portal muestra: 200 { "estado_interrupcion": null, "estado_servicio": "CON_SERVICIO", "hora_estimada": null, "suministro": "40

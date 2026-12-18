@@ -1,0 +1,2 @@
+[TC-095] estado=PASSED duración=0.82s
+OK: panel muestra: 200 · total 10 [ { "canal": "SMS_SIMULADO", "creada_en": "2026-12-17T20:40:33-05:00", "estado": "REGISTRADA", 

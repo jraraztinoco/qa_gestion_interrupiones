@@ -1,0 +1,3 @@
+[TC-096] estado=PASSED duración=0.89s
+OK: indicadores: 200 { "activas": 1, "clientes_afectados_activos": 10, "compensables": 0, "duraci
+OK: auditoría: total 1

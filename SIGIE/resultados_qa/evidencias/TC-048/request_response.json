@@ -1,0 +1,104 @@
+[
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "1234567",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "400100011",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "ABCDEFGH",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": "4001 001",
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/reportes",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "suministro": 40010001,
+      "telefono": "987654321"
+    },
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.5
+  }
+]

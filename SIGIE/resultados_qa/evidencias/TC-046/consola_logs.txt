@@ -1,0 +1,3 @@
+[TC-046] estado=PASSED duración=0.0s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.6 ms)
+OK: 201 {'duplicado': False, 'estado': 'Abierto', 'interrupcion_id': None, 'seguimiento': 'R-000001'}

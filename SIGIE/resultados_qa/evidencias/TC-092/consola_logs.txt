@@ -1,0 +1,7 @@
+[TC-092] estado=PASSED duración=1.09s
+OK: asignar: 200 { "alimentador": "AL-01", "causa": "FALLA_EQUIPO", "clientes_afectados": 10, "compensable": null, "cuadril
+OK: En atención: 200 { "alimentador": "AL-01", "causa": "FALLA_EQUIPO", "clientes_afectados": 10, "compensable": null, "cuadril
+OK: Restablecida: 200 { "alimentador": "AL-01", "causa": "FALLA_EQUIPO", "clientes_afectados": 10, "compensable": false, "cuadri
+OK: Cerrada: 200 { "alimentador": "AL-01", "causa": "FALLA_EQUIPO", "clientes_afectados": 10, "compensable": false, "cuadri
+OK: fila final: INT-0001 NO_PROGRAMADA AL-01 Cerrada CU-01 10 0 No
+OK: muestra la duración medida

@@ -1,0 +1,8 @@
+[TC-011] estado=PASSED duración=0.01s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.7 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.7 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.5 ms)
+GET /api/interrupciones/INT-0001 usuario=despachador1 -> HTTP 200 (2.0 ms)
+OK: interrupción creada: INT-0001
+OK: estado Probable
+OK: reportes vinculados: ['R-000001', 'R-000002', 'R-000003']

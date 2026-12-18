@@ -1,0 +1,111 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:23-05:00",
+      "inicio": "2026-12-17T15:40:23-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:23-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T15:40:23-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "POST /api/interrupciones/INT-0001/cuadrilla",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "cuadrilla_id": "CU-01"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:23-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T15:40:23-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "En atención"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "En atención",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:23-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T15:40:23-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "Restablecida",
+      "restablecida_en": "2026-12-17T19:40:23-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": false,
+      "cuadrilla": "CU-01",
+      "duracion_min": 240,
+      "estado": "Restablecida",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:23-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T15:40:23-05:00",
+      "motivo": null,
+      "restablecida_en": "2026-12-17T19:40:23-05:00",
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.4
+  }
+]

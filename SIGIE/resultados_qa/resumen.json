@@ -1,0 +1,194 @@
+{
+ "abiertos": [
+  "FIND-04",
+  "FIND-06"
+ ],
+ "findings": [
+  [
+   "FIND-01",
+   "HYP-01",
+   "Bug",
+   "Alta",
+   "HU-001 / HU-008",
+   "El cliente no puede volver a reportar si su reporte sigue Vinculado a una interrupción ya Restablecida",
+   "1. Crear interrupción en AL-01. 2. Reportar 40010001 (queda Vinculado). 3. Asignar cuadrilla, En atención, Restablecida. 4. Reportar de nuevo 40010001.",
+   "El chequeo de duplicado considera `Abierto` y `Vinculado` sin mirar el estado de la interrupción; los reportes pasan a `Resuelto` solo al Cerrar.",
+   "Resolver los reportes al Restablecer, o permitir un reporte nuevo (reincidencia) cuando la interrupción vinculada ya está Restablecida."
+  ],
+  [
+   "FIND-02",
+   "HYP-02",
+   "Bug",
+   "Alta",
+   "HU-005",
+   "Un reporte Abierto antiguo bloquea al suministro y nunca cuenta para agrupar",
+   "1. Reportar 40020001 en T0. 2. Un día después reportar 40020002 y 40020003. 3. Reportar de nuevo 40020001.",
+   "La ventana de 30 minutos solo se aplica al conteo, no al bloqueo por duplicado; los reportes `Abierto` no vencen.",
+   "Vencer o resolver los reportes Abierto tras la ventana, o contar suministros distintos con reportes activos recientes."
+  ],
+  [
+   "FIND-03",
+   "HYP-03",
+   "Bug",
+   "Alta",
+   "HU-004 / HU-007 / HU-008",
+   "Una programada puede ponerse En atención antes de su inicio y se mide una duración negativa",
+   "1. Programar AL-01 a 72 h. 2. Asignar cuadrilla y pasar a En atención. 3. Consultar un suministro (SIN_SERVICIO). 4. Restablecer sin fecha.",
+   "No se valida la transición contra `inicio`; con `restablecida_en` omitido no se valida que sea posterior al inicio (duracion_min = -4320).",
+   "Exigir que `En atención` en programadas ocurra desde `inicio` y rechazar duraciones menores a 0."
+  ],
+  [
+   "FIND-04",
+   "HYP-04",
+   "Duda",
+   "Media",
+   "HU-005 / HU-002",
+   "Reportes anónimos falsos pueden hacer que un alimentador completo figure SIN_SERVICIO",
+   "1. Sin token, enviar 3 reportes de AL-02 con teléfonos inventados. 2. Consultar 40020009.",
+   "D-09 crea la interrupción Probable sin verificar al reportante y la consulta pública la muestra como corte.",
+   "No mostrar Probable al público o exigir verificación (OTP, límite por IP)."
+  ],
+  [
+   "FIND-05",
+   "HYP-06",
+   "Bug",
+   "Media",
+   "HU-011",
+   "El bloqueo permite distinguir usuarios existentes de inexistentes",
+   "1. 5 claves erróneas para despachador1 y 5 para fantasma. 2. Un sexto intento en cada uno.",
+   "El contador de fallos solo se lleva para usuarios que existen.",
+   "Aplicar el contador y el mensaje igual a usuarios inexistentes."
+  ],
+  [
+   "FIND-06",
+   "HYP-07",
+   "Duda",
+   "Media",
+   "HU-011",
+   "Un atacante anónimo puede bloquear a un supervisor",
+   "1. 5 claves erróneas para supervisor1 sin sesión. 2. Login legítimo con la clave correcta.",
+   "El bloqueo es por cuenta, sin criterio de origen.",
+   "Bloqueo por usuario más IP, retardo progresivo o CAPTCHA."
+  ],
+  [
+   "FIND-07",
+   "HYP-10",
+   "Bug",
+   "Media",
+   "HU-001",
+   "El teléfono acepta dígitos Unicode no latinos",
+   "1. POST /api/reportes con teléfono '9' seguido de 8 dígitos arábigo-índicos.",
+   "La expresión regular usa `\\d`, que en Python incluye dígitos Unicode.",
+   "Usar `[0-9]`."
+  ],
+  [
+   "FIND-08",
+   "HYP-08",
+   "Duda",
+   "Baja",
+   "HU-011",
+   "Un token emitido antes del bloqueo sigue vigente",
+   "1. Login. 2. 5 fallos. 3. Usar el token anterior.",
+   "Los tokens no se revocan al bloquear la cuenta.",
+   "Definir si el bloqueo revoca sesiones activas."
+  ],
+  [
+   "FIND-09",
+   "HYP-11",
+   "Bug",
+   "Baja",
+   "HU-002 / HU-001",
+   "Un suministro con dígitos de ancho completo da 404 en vez de 422",
+   "1. GET /api/suministros/４００１０００１/estado.",
+   "Misma causa que FIND-07.",
+   "Usar `[0-9]`."
+  ],
+  [
+   "FIND-10",
+   "HYP-12",
+   "Bug",
+   "Baja",
+   "RNF-004",
+   "No hay límite de tamaño del cuerpo de la petición",
+   "1. POST /api/reportes con cuerpo JSON de 5 MB.",
+   "No se configuró un máximo de contenido.",
+   "Limitar el cuerpo (por ejemplo, 16 KB) y responder 413."
+  ],
+  [
+   "FIND-11",
+   "HYP-14",
+   "Bug",
+   "Media",
+   "HU-011 / Panel",
+   "El panel no avisa cuando la sesión vence: la lista se vacía en silencio",
+   "1. Ingresar y registrar una interrupción. 2. Vence el token. 3. Pulsar Actualizar lista.",
+   "La función que carga la lista no revisa el código 401 ni muestra mensaje; el panel sigue como si hubiera sesión.",
+   "Ante 401, mostrar «Su sesión venció» y volver al ingreso."
+  ],
+  [
+   "FIND-12",
+   "HYP-15",
+   "Bug",
+   "Media",
+   "HU-003 / Panel",
+   "Doble clic en Registrar crea la interrupción pero la pantalla muestra el error 409 de la segunda solicitud",
+   "1. Completar el formulario válido. 2. Doble clic en Registrar.",
+   "El botón no se deshabilita mientras la solicitud está en curso y se muestra el último resultado recibido.",
+   "Deshabilitar el botón durante la llamada y mostrar un mensaje por cada acción."
+  ],
+  [
+   "FIND-13",
+   "HYP-16",
+   "Duda",
+   "Baja",
+   "HU-011 / Panel",
+   "Al recargar la página se pierde la sesión",
+   "1. Ingresar. 2. Recargar la página.",
+   "El token solo vive en una variable de la página (decisión CA-UI-5).",
+   "Confirmar con el PO si debe conservarse la sesión mientras no venza."
+  ],
+  [
+   "FIND-14",
+   "HYP-17",
+   "UX",
+   "Baja",
+   "HU-011 / Panel",
+   "La tecla Enter no inicia sesión",
+   "1. Escribir usuario y clave. 2. Pulsar Enter.",
+   "Los campos no están dentro de un formulario.",
+   "Usar un formulario para que Enter envíe el ingreso."
+  ],
+  [
+   "FIND-15",
+   "HYP-18",
+   "UX",
+   "Baja",
+   "Panel",
+   "En celular (375 px) la tabla obliga a desplazar la pantalla horizontalmente",
+   "1. Abrir el panel en 375 px. 2. Registrar una interrupción.",
+   "La tabla de 8 columnas no tiene diseño adaptable.",
+   "Contenedor con desplazamiento propio o tarjetas en pantallas pequeñas."
+  ]
+ ],
+ "estados": {
+  "PASSED": 116
+ },
+ "por_prio": {
+  "P1": {
+   "PASSED": 48
+  },
+  "P2": {
+   "PASSED": 38
+  },
+  "P3": {
+   "PASSED": 24
+  },
+  "P4": {
+   "PASSED": 6
+  }
+ },
+ "r1": {
+  "PASSED": 79,
+  "FAILED": 4
+ }
+}

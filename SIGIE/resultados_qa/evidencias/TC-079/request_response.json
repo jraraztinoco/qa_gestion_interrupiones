@@ -1,0 +1,752 @@
+[
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 2.3
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 6.4
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 5.6
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 3.6
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 5.5
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 8.1
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 9.1
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 10.0
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 7.6
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 5.0
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 11.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 13.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 15.3
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 8.1
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 14.1
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 22.4
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 23.3
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 12.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 13.1
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 10.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 13.5
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 9.9
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 10.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 14.6
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 14.5
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 12.5
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 11.6
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 18.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 22.1
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 23.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 29.6
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 9.0
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 12.6
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 20.0
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 15.4
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 7.4
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 20.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 18.7
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 24.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 26.4
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 11.1
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 31.4
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 30.5
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 16.9
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 13.8
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 15.5
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 14.9
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 12.0
+  },
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 10.3
+  }
+]

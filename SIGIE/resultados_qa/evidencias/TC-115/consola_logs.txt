@@ -1,0 +1,7 @@
+[TC-115] estado=PASSED duración=0.89s
+GET /api/auditoria?entidad_id=R-000001 usuario=supervisor1 -> HTTP 200 (2.1 ms)
+OK: despachador1 ve la sección de reporte
+OK: supervisor1 ve la sección de reporte
+OK: operador1 ve la sección de reporte
+OK: respuesta del reporte: 201 { "duplicado": false, "estado": "Abierto", "interrupcion_id": null, "seguimiento": "R-000001" }
+OK: auditoría: [('CREAR_REPORTE', 'operador1')]

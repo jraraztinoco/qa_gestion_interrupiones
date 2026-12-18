@@ -1,0 +1,3 @@
+[TC-006] estado=PASSED duración=0.0s
+POST /api/interrupciones usuario=operador1 -> HTTP 403 (1.5 ms)
+OK: HTTP 403

@@ -1,0 +1,17 @@
+[
+  {
+    "solicitud": "GET /api/suministros/40010001/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "estado_interrupcion": null,
+      "estado_servicio": "CON_SERVICIO",
+      "hora_estimada": null,
+      "suministro": "40010001",
+      "tipo": null
+    },
+    "ms": 1.3
+  }
+]

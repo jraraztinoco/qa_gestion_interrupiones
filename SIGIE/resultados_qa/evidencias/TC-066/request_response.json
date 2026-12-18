@@ -1,0 +1,95 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "PUT /api/auditoria",
+    "usuario": "supervisor1",
+    "cuerpo": {
+      "x": 1
+    },
+    "reloj_de_prueba": null,
+    "http": 405,
+    "respuesta": {
+      "error": {
+        "codigo": "METODO_NO_PERMITIDO",
+        "mensaje": "Método no permitido"
+      }
+    },
+    "ms": 1.4
+  },
+  {
+    "solicitud": "PUT /api/interrupciones/INT-0001",
+    "usuario": "supervisor1",
+    "cuerpo": {
+      "x": 1
+    },
+    "reloj_de_prueba": null,
+    "http": 405,
+    "respuesta": {
+      "error": {
+        "codigo": "METODO_NO_PERMITIDO",
+        "mensaje": "Método no permitido"
+      }
+    },
+    "ms": 1.4
+  },
+  {
+    "solicitud": "DELETE /api/auditoria",
+    "usuario": "supervisor1",
+    "cuerpo": {
+      "x": 1
+    },
+    "reloj_de_prueba": null,
+    "http": 405,
+    "respuesta": {
+      "error": {
+        "codigo": "METODO_NO_PERMITIDO",
+        "mensaje": "Método no permitido"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "DELETE /api/interrupciones/INT-0001",
+    "usuario": "supervisor1",
+    "cuerpo": {
+      "x": 1
+    },
+    "reloj_de_prueba": null,
+    "http": 405,
+    "respuesta": {
+      "error": {
+        "codigo": "METODO_NO_PERMITIDO",
+        "mensaje": "Método no permitido"
+      }
+    },
+    "ms": 1.5
+  }
+]

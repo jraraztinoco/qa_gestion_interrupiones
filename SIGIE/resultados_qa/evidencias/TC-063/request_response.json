@@ -1,0 +1,79 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-01",
+      "inicio": "2026-12-20T20:40:31-05:00",
+      "fin": "2026-12-21T00:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "MANTENIMIENTO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": "2026-12-21T00:40:31-05:00",
+      "hora_estimada": "2026-12-21T00:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-20T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "PROGRAMADA"
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-01",
+      "inicio": "2026-12-20T22:40:31-05:00",
+      "fin": "2026-12-21T02:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 409,
+    "respuesta": {
+      "error": {
+        "codigo": "CRUCE_DE_PROGRAMACION",
+        "mensaje": "Se cruza con otra programación del alimentador"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "PROGRAMADA",
+      "alimentador": "AL-01",
+      "inicio": "2026-12-21T00:40:31-05:00",
+      "fin": "2026-12-21T04:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "MANTENIMIENTO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": "2026-12-21T04:40:31-05:00",
+      "hora_estimada": "2026-12-21T04:40:31-05:00",
+      "id": "INT-0002",
+      "inicio": "2026-12-21T00:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "PROGRAMADA"
+    },
+    "ms": 1.6
+  }
+]

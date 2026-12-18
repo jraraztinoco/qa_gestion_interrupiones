@@ -1,0 +1,4 @@
+[TC-062] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 422 (1.6 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 422 (1.7 ms)
+OK: HTTP [422, 422]

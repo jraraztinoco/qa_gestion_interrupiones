@@ -1,0 +1,8 @@
+[TC-030] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.4 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.5 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.7 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: setup: interrupción creada en AL-03 (HTTP 201)
+OK: setup: interrupción creada en AL-04 (HTTP 201)
+OK: [10, 5, 3]

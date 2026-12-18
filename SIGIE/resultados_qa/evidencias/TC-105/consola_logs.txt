@@ -1,0 +1,3 @@
+[TC-105] estado=PASSED duración=0.0s
+GET /api/suministros/４００１０００１/estado usuario=(sin token) -> HTTP 422 (2.1 ms)
+OK: HTTP 422

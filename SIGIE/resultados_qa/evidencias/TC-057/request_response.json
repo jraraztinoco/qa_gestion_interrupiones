@@ -1,0 +1,72 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-20T13:00:00-05:00",
+      "inicio": "2026-12-20T10:01:00-05:00"
+    },
+    "reloj_de_prueba": "2026-12-20T10:00:00-05:00",
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "INICIO_INVALIDO",
+        "mensaje": "El inicio no puede ser futuro ni de más de 24 h atrás"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-20T13:00:00-05:00",
+      "inicio": "2026-12-19T10:00:00-05:00"
+    },
+    "reloj_de_prueba": "2026-12-20T10:00:00-05:00",
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-20T13:00:00-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-19T10:00:00-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "CLIMA",
+      "hora_estimada": "2026-12-20T13:00:00-05:00",
+      "inicio": "2026-12-19T09:59:00-05:00"
+    },
+    "reloj_de_prueba": "2026-12-20T10:00:00-05:00",
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "INICIO_INVALIDO",
+        "mensaje": "El inicio no puede ser futuro ni de más de 24 h atrás"
+      }
+    },
+    "ms": 1.8
+  }
+]

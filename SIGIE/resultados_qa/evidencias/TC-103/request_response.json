@@ -1,0 +1,129 @@
+[
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "expira_en": "2026-12-17T21:40:22-05:00",
+      "rol": "despachador",
+      "token": "***"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "GET /api/interrupciones",
+    "usuario": "(token manual)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "items": [],
+      "total": 0
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.7
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.5
+  },
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "despachador1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.6
+  },
+  {
+    "solicitud": "GET /api/interrupciones",
+    "usuario": "(token manual)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "NO_AUTENTICADO",
+        "mensaje": "Token ausente, inválido o vencido"
+      }
+    },
+    "ms": 1.6
+  }
+]

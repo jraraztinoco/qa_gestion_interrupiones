@@ -1,0 +1,6 @@
+[TC-068] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.6 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 409 (1.7 ms)
+GET /api/auditoria?entidad_id=INT-0001 usuario=supervisor1 -> HTTP 200 (1.5 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: HTTP 409, registros 1

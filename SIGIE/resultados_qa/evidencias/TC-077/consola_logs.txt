@@ -1,0 +1,15 @@
+[TC-077] estado=PASSED duración=0.03s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.7 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 200 (2.2 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.7 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (2.4 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (2.0 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (3.3 ms)
+POST /api/interrupciones/INT-0002/cuadrilla usuario=despachador1 -> HTTP 200 (2.2 ms)
+PATCH /api/interrupciones/INT-0002/estado usuario=despachador1 -> HTTP 200 (1.9 ms)
+PATCH /api/interrupciones/INT-0002/estado usuario=despachador1 -> HTTP 200 (1.8 ms)
+PATCH /api/interrupciones/INT-0002/estado usuario=despachador1 -> HTTP 200 (1.6 ms)
+GET /api/indicadores usuario=supervisor1 -> HTTP 200 (1.8 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: setup: interrupción creada en AL-02 (HTTP 201)
+OK: {'activas': 0, 'clientes_afectados_activos': 0, 'compensables': 0, 'duracion_promedio_min': 120.0}

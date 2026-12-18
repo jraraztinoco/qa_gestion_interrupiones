@@ -1,0 +1,5 @@
+[TC-044] estado=PASSED duración=0.0s
+GET /api/suministros/99999999/estado usuario=(sin token) -> HTTP 404 (1.4 ms)
+GET /api/suministros/1234567/estado usuario=(sin token) -> HTTP 422 (1.6 ms)
+GET /api/suministros/ABCDEFGH/estado usuario=(sin token) -> HTTP 422 (1.4 ms)
+OK: HTTP [404, 422, 422]

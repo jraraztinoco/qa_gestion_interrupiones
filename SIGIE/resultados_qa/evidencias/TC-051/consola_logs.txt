@@ -1,0 +1,4 @@
+[TC-051] estado=PASSED duración=0.0s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.8 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 422 (1.9 ms)
+OK: HTTP 201 y 422

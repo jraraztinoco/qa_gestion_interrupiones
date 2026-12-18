@@ -1,0 +1,10 @@
+[TC-098] estado=PASSED duración=0.01s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (2.0 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.7 ms)
+POST /api/interrupciones/INT-0001/cuadrilla usuario=despachador1 -> HTTP 200 (1.9 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.6 ms)
+PATCH /api/interrupciones/INT-0001/estado usuario=despachador1 -> HTTP 200 (1.9 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.6 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: HTTP 201, duplicado=False
+OK: seguimiento nuevo R-000002 (antes R-000001)

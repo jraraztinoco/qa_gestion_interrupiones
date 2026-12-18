@@ -1,0 +1,13 @@
+[TC-074] estado=PASSED duración=0.02s
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.5 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.6 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.6 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.8 ms)
+POST /api/interrupciones usuario=despachador1 -> HTTP 201 (1.7 ms)
+PATCH /api/interrupciones/INT-0001/hora-estimada usuario=despachador1 -> HTTP 422 (1.7 ms)
+PATCH /api/interrupciones/INT-0001/hora-estimada usuario=despachador1 -> HTTP 422 (1.7 ms)
+PATCH /api/interrupciones/INT-0002/hora-estimada usuario=despachador1 -> HTTP 409 (1.7 ms)
+PATCH /api/interrupciones/INT-0003/hora-estimada usuario=despachador1 -> HTTP 409 (1.6 ms)
+OK: setup: interrupción creada en AL-01 (HTTP 201)
+OK: HTTP [422, 422, 409, 409]
+OK: códigos de error

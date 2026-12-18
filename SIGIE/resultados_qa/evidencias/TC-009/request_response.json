@@ -1,0 +1,19 @@
+[
+  {
+    "solicitud": "POST /api/auth/login",
+    "usuario": "(sin token)",
+    "cuerpo": {
+      "usuario": "' OR '1'='1",
+      "clave": "***"
+    },
+    "reloj_de_prueba": null,
+    "http": 401,
+    "respuesta": {
+      "error": {
+        "codigo": "CREDENCIALES_INVALIDAS",
+        "mensaje": "Usuario o clave incorrectos"
+      }
+    },
+    "ms": 1.4
+  }
+]

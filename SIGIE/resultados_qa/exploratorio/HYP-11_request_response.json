@@ -1,0 +1,16 @@
+[
+  {
+    "solicitud": "GET /api/suministros/４００１０００１/estado",
+    "usuario": "(sin token)",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 422,
+    "respuesta": {
+      "error": {
+        "codigo": "FORMATO_INVALIDO",
+        "mensaje": "El suministro debe tener 8 dígitos numéricos"
+      }
+    },
+    "ms": 1.7
+  }
+]

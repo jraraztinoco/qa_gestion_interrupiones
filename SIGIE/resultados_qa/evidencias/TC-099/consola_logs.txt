@@ -1,0 +1,8 @@
+[TC-099] estado=PASSED duración=0.01s
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.8 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (1.7 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (2.0 ms)
+POST /api/reportes usuario=(sin token) -> HTTP 201 (2.0 ms)
+GET /api/interrupciones usuario=despachador1 -> HTTP 200 (1.8 ms)
+OK: re-reporte HTTP 201, duplicado=False
+OK: interrupciones creadas: 1

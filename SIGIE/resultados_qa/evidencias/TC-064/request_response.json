@@ -1,0 +1,173 @@
+[
+  {
+    "solicitud": "POST /api/interrupciones",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "tipo": "NO_PROGRAMADA",
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "hora_estimada": "2026-12-17T23:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 201,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": null,
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "POST /api/interrupciones/INT-0001/cuadrilla",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "cuadrilla_id": "CU-01"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-17T23:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/hora-estimada",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "hora_estimada": "2026-12-18T01:40:31-05:00"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "cambio": true,
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "Confirmada",
+      "fin": null,
+      "hora_estimada": "2026-12-18T01:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "PATCH /api/interrupciones/INT-0001/estado",
+    "usuario": "despachador1",
+    "cuerpo": {
+      "estado": "En atención"
+    },
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "alimentador": "AL-01",
+      "causa": "FALLA_EQUIPO",
+      "clientes_afectados": 10,
+      "compensable": null,
+      "cuadrilla": "CU-01",
+      "duracion_min": null,
+      "estado": "En atención",
+      "fin": null,
+      "hora_estimada": "2026-12-18T01:40:31-05:00",
+      "id": "INT-0001",
+      "inicio": "2026-12-17T20:40:31-05:00",
+      "motivo": null,
+      "restablecida_en": null,
+      "tipo": "NO_PROGRAMADA"
+    },
+    "ms": 1.8
+  },
+  {
+    "solicitud": "GET /api/auditoria?entidad_id=INT-0001",
+    "usuario": "supervisor1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 200,
+    "respuesta": {
+      "items": [
+        {
+          "accion": "CREAR_INTERRUPCION",
+          "antes": null,
+          "despues": {
+            "estado": "Confirmada"
+          },
+          "entidad_id": "INT-0001",
+          "fecha": "2026-12-17T20:40:31-05:00",
+          "id": 1,
+          "usuario": "despachador1"
+        },
+        {
+          "accion": "ASIGNAR_CUADRILLA",
+          "antes": {
+            "cuadrilla": null
+          },
+          "despues": {
+            "cuadrilla": "CU-01"
+          },
+          "entidad_id": "INT-0001",
+          "fecha": "2026-12-17T20:40:31-05:00",
+          "id": 2,
+          "usuario": "despachador1"
+        },
+        {
+          "accion": "CAMBIO_HORA_ESTIMADA",
+          "antes": {
+            "hora_estimada": "2026-12-17T23:40:31-05:00"
+          },
+          "despues": {
+            "hora_estimada": "2026-12-18T01:40:31-05:00"
+          },
+          "entidad_id": "INT-0001",
+          "fecha": "2026-12-17T20:40:31-05:00",
+          "id": 3,
+          "usuario": "despachador1"
+        },
+        {
+          "accion": "CAMBIO_ESTADO",
+          "antes": {
+            "estado": "Confirmada"
+          },
+          "despues": {
+            "estado": "En atención"
+          },
+          "entidad_id": "INT-0001",
+          "fecha": "2026-12-17T20:40:31-05:00",
+          "id": 4,
+          "usuario": "despachador1"
+        }
+      ],
+      "total": 4
+    },
+    "ms": 1.6
+  }
+]

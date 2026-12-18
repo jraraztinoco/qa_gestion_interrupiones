@@ -1,0 +1,7 @@
+[TC-080] estado=PASSED duración=0.01s
+POST /api/reportes usuario=(sin token) -> HTTP 422 (1.8 ms)
+GET /api/nada usuario=(sin token) -> HTTP 404 (1.6 ms)
+PUT /api/reportes usuario=(sin token) -> HTTP 405 (1.6 ms)
+OK: HTTP 422 {'error': {'codigo': 'FORMATO_INVALIDO', 'mensaje': 'El cuerpo debe ser un objeto JSON'}}
+OK: HTTP 404 {'error': {'codigo': 'NO_ENCONTRADO', 'mensaje': 'Recurso no encontrado'}}
+OK: HTTP 405 {'error': {'codigo': 'METODO_NO_PERMITIDO', 'mensaje': 'Método no permitido'}}

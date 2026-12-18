@@ -1,0 +1,4 @@
+[TC-091] estado=PASSED duración=0.8s
+OK: con 47 h: 422 { "error": { "codigo": "ANTICIPACION_INSUFICIENTE", "mensaje": "La programación requiere al menos 48 h de 
+OK: con 49 h: 201 { "alimentador": "AL-02", "causa": "MANTENIMIENTO", "clientes_afectados": 10, "compensable": null, "cuadri
+OK: la tabla lista la programada

@@ -1,0 +1,9 @@
+[TC-102] estado=PASSED duración=0.01s
+POST /api/auth/login usuario=(sin token) -> HTTP 401 (1.6 ms)
+POST /api/auth/login usuario=(sin token) -> HTTP 401 (1.6 ms)
+POST /api/auth/login usuario=(sin token) -> HTTP 401 (1.6 ms)
+POST /api/auth/login usuario=(sin token) -> HTTP 401 (1.5 ms)
+POST /api/auth/login usuario=(sin token) -> HTTP 401 (1.3 ms)
+POST /api/auth/login usuario=(sin token) -> HTTP 423 (1.4 ms)
+OK: 5 fallos: [401, 401, 401, 401, 401]
+OK: sexto intento HTTP 423

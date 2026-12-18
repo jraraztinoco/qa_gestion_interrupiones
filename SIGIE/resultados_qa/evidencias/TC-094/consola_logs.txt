@@ -1,0 +1,4 @@
+[TC-094] estado=PASSED duración=0.88s
+OK: sin motivo: 422 { "error": { "codigo": "MOTIVO_OBLIGATORIO", "mensaje": "La cancelación exige motivo" } }
+OK: con motivo: 200 { "alimentador": "AL-01", "causa": "FALLA_EQUIPO", "clientes_afectados": 10, "compensable": null, "cuadril
+OK: la fila queda Cancelada

@@ -1,0 +1,3 @@
+[TC-112] estado=PASSED duración=0.93s
+OK: detalle con INT-0001 y CU-01
+OK: cuadrillas: CU-01: Asignada | CU-02: Disponible | CU-03: Disponible

@@ -1,0 +1,30 @@
+[
+  {
+    "solicitud": "GET /api/indicadores",
+    "usuario": "despachador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.4
+  },
+  {
+    "solicitud": "GET /api/indicadores",
+    "usuario": "operador1",
+    "cuerpo": null,
+    "reloj_de_prueba": null,
+    "http": 403,
+    "respuesta": {
+      "error": {
+        "codigo": "SIN_PERMISO",
+        "mensaje": "Su rol no permite esta operación"
+      }
+    },
+    "ms": 1.7
+  }
+]
